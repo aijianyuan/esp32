@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/CMakeFiles/bootloader
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/CMakeFiles/bootloader.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/CMakeFiles/bootloader-complete.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/code/esp/code/export/WiFi/09_WiFi_CAMERA/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

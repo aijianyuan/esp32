@@ -1,0 +1,19 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "d:\\code\\esp\\esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.toolsPathWin": "d:\\code\\esp\\tool",
+    "files.autoGuessEncoding": true,
+    "idf.portWin": "COM14",
+    "idf.flashType": "UART",
+    "idf.port": "/dev/ttyUSB0",
+    "idf.espIdfPath": "/root/esp/v5.4/esp-idf",
+    "idf.toolsPath": "/root/.espressif",
+    "files.associations": {
+        "wifi_config.h": "c",
+        "lwip_demo.h": "c"
+    },
+    "idf.pythonInstallPath": "d:\\code\\esp\\tool\\tools\\idf-python\\3.11.2\\python.exe"
+}
